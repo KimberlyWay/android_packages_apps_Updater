@@ -110,5 +110,7 @@ fun UpdateEntity.toUpdate() = Update(
     payloadSize = payloadSize,
     payloadPropertiesOffset = payloadPropertiesOffset,
     payloadPropertiesSize = payloadPropertiesSize,
-    downloadUrl = downloadUrl
+    downloadUrl = downloadUrl,
+    // [alioth-local] Not stored: only packages from the feed have a URL.
+    isAvailableOnline = downloadUrl != null,
 )
